@@ -15,4 +15,6 @@ Sito: https://danilospano00.github.io/hotel-giappone-2027/
 2. Copia `osaka.html` in `<nome>.html` e cambia il titolo e il file dati.
 3. In `index.html` scrivi `<nome>.html` nel campo `pagina` della tappa.
 
+Quando cambi un file `.js` o `.css`, alza il numero `?v=` nelle pagine che lo caricano: GitHub Pages tiene i file in cache per dieci minuti.
+
 Per provare il sito in locale: `python3 -m http.server 8427` da questa cartella.
