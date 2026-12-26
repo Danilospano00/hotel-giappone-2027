@@ -14,6 +14,7 @@ window.CITTA = {
 id: 'osaka',
 nome: 'Osaka',
 quando: '10-12 maggio 2027, 2 notti, 4 persone',
+notti: 2,
 attuale: {n:'Estate Kuromon Bekkan D', u:B('estate-kuromon-bekkan-d'), s:'Booking', tot:96, righe:['4 futon, 30 m², solo scale, voto 8,6','Si annulla gratis fino al 10 marzo']},
 aperte: [
 {n:"Sakuragawa House", s:"Trip.com", u:T(134772528), v:"9,1", r:77, pul:9.2, m:"26-30", letti:"2 matrimoniali", veri:1, asc:0, tot:79, fino:"25 aprile", arr:"dalle 16, codice d'accesso", arrivo:"ok", z:"Sakuragawa a 490 m, Namba a 2 km", nota:"Stessa casa del 侘inn-樱川 su Booking, dove costa 90 €", alt:[["Booking",90,B("cha-inn-ying-chuan"),1],["Agoda",100,G("inn-h81050215/hotel/all")]]},
