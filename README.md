@@ -5,7 +5,7 @@ Sito: https://danilospano00.github.io/hotel-giappone-2027/
 
 - `index.html`: itinerario, con una tappa per città
 - `osaka.html`: pagina degli hotel di Osaka
-- `citta.js`: costruisce la pagina di una città (lista, filtri, strutture tolte)
+- `citta.js`: costruisce la pagina di una città (lista, zona, prezzi, strutture tolte). Con `col:1` nei dati scrive «Colazione inclusa»
 - `citta/osaka.js`: dati di Osaka, con prezzi letti il 26 dicembre 2026
 - `stile.css`: stile comune
 

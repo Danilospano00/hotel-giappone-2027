@@ -19,14 +19,8 @@ ${a?`<div class="now row">
 
 <main class="in">
 <h2>Consigliati <span id="conta" aria-live="polite"></span></h2>
-<div class="tools">
-<label><input type="checkbox" id="f-ora">Arrivo a ogni ora</label>
-<label><input type="checkbox" id="f-letti">Letti veri</label>
-<label><input type="checkbox" id="f-asc">Ascensore</label>
-<select id="ordine" aria-label="Ordina"><option value="tot">Per prezzo</option><option value="pul">Per pulizia</option><option value="r">Per recensioni</option></select>
-</div>
 <ul id="lista"></ul>
-<p id="vuoto" hidden>Nessuna struttura con questi filtri.</p>
+<p id="vuoto" hidden>Le hai tolte tutte.</p>
 <details id="box" hidden><summary id="quanti"></summary><ul id="tolti"></ul></details>
 </main>`);
 
@@ -34,16 +28,14 @@ let via=[];
 try{const s=JSON.parse(localStorage.getItem(K));if(Array.isArray(s))via=s}catch{}
 const salva=()=>{try{localStorage.setItem(K,JSON.stringify(via))}catch{}};
 const voce=x=>`<li class="row"><div><a class="n" href="${esc(x.u)}">${esc(x.n)}</a>
-<p class="d">${esc(x.letti)}, voto ${esc(x.v)} (${esc(x.r.toLocaleString('it-IT',{useGrouping:'always'}))})</p>
 <p class="d">${esc(x.z)}</p>
-<p class="d">Arrivo: ${esc(x.arr)}${x.asc?', ascensore':''}</p>
+${x.col?`<p class="d">Colazione inclusa</p>`:''}
 ${/Expedia|Agoda/.test(x.s)?`<p class="d">Su ${esc(x.s)} scegli la tariffa rimborsabile</p>`:''}
 ${x.alt.length?`<p class="d alt">${x.alt.map(([s,p,u])=>`<a href="${esc(u)}">${esc(s)} ${esc(p)} € totale</a>`).join('')}</p>`:''}</div>
 <div class="p"><b>${prezzo(x.tot)}</b><span class="q"><small>${esc(x.s)}</small><small>gratis fino al ${esc(x.fino)}</small></span></div>
 <button class="x" data-n="${esc(x.n)}" aria-label="Togli ${esc(x.n)}">×</button></li>`;
 const draw=()=>{
- const k=$('ordine').value;
- const L=D.filter(x=>!via.includes(x.n)&&(!$('f-ora').checked||x.arrivo==='ok')&&(!$('f-letti').checked||x.veri)&&(!$('f-asc').checked||x.asc)).sort((a,b)=>k==='tot'?a.tot-b.tot:(b[k]||0)-(a[k]||0));
+ const L=D.filter(x=>!via.includes(x.n)).sort((a,b)=>a.tot-b.tot);
  $('lista').innerHTML=L.map(voce).join('');
  $('conta').textContent=`(${L.length})`;
  $('vuoto').hidden=L.length>0;
@@ -62,6 +54,5 @@ $('tolti').addEventListener('click',e=>{
  const b=e.target.closest('button'); if(!b)return;
  via=via.filter(n=>n!==b.dataset.n); salva(); draw();
 });
-['f-ora','f-letti','f-asc','ordine'].forEach(i=>$(i).addEventListener('change',draw));
 draw();
 }
