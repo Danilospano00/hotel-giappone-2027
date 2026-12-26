@@ -3,7 +3,16 @@
 Alloggi a confronto per quattro persone, una città per volta.
 Sito: https://danilospano00.github.io/hotel-giappone-2027/
 
-- `index.html`: pagina, stile e script
+- `index.html`: itinerario, con una tappa per città
+- `osaka.html`: pagina degli hotel di Osaka
+- `citta.js`: costruisce la pagina di una città (lista, filtri, strutture tolte)
 - `citta/osaka.js`: dati di Osaka, con prezzi letti il 26 dicembre 2026
+- `stile.css`: stile comune
 
-Per provarlo in locale: `python3 -m http.server 8427` da questa cartella.
+## Aggiungere una città
+
+1. Crea `citta/<nome>.js` sul modello di `citta/osaka.js`: un oggetto `window.CITTA` con `id`, `nome`, `quando`, `aperte` e, se c'è già una prenotazione, `attuale`. L'`id` deve essere diverso per ogni città, perché distingue le strutture tolte salvate nel browser.
+2. Copia `osaka.html` in `<nome>.html` e cambia il titolo e il file dati.
+3. In `index.html` scrivi `<nome>.html` nel campo `pagina` della tappa.
+
+Per provare il sito in locale: `python3 -m http.server 8427` da questa cartella.
