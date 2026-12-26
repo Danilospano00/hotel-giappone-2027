@@ -3,6 +3,7 @@
 const C=window.CITTA, D=C.aperte, K='hotel-giappone-tolti-'+C.id;
 const $=i=>document.getElementById(i);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const al=g=>(/^(8|11) /.test(g)?'all’':'al ')+g;
 const a=C.attuale;
 const prezzo=t=>{const n=t/C.notti;return `<span>${esc(t)} € <i>totale</i></span><small>${n.toLocaleString('it-IT',{minimumFractionDigits:Number.isInteger(n)?0:2,maximumFractionDigits:2})} € a notte</small>`};
 
@@ -32,7 +33,7 @@ const voce=x=>`<li class="row"><div><a class="n" href="${esc(x.u)}">${esc(x.n)}<
 ${x.col?`<p class="d">Colazione inclusa</p>`:''}
 ${/Expedia|Agoda/.test(x.s)?`<p class="d">Su ${esc(x.s)} scegli la tariffa rimborsabile</p>`:''}
 ${x.alt.length?`<p class="d alt">${x.alt.map(([s,p,u])=>`<a href="${esc(u)}">${esc(s)} ${esc(p)} € totale</a>`).join('')}</p>`:''}</div>
-<div class="p"><b>${prezzo(x.tot)}</b><span class="q"><small>${esc(x.s)}</small><small>gratis fino al ${esc(x.fino)}</small></span></div>
+<div class="p"><b>${prezzo(x.tot)}</b><span class="q"><small>${esc(x.s)}</small><small>gratis fino ${al(esc(x.fino))}</small></span></div>
 <button class="x" data-n="${esc(x.n)}" aria-label="Togli ${esc(x.n)}">×</button></li>`;
 const draw=()=>{
  const L=D.filter(x=>!via.includes(x.n)).sort((a,b)=>a.tot-b.tot);

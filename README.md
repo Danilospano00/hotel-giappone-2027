@@ -4,9 +4,9 @@ Alloggi a confronto per quattro persone, una città per volta.
 Sito: https://danilospano00.github.io/hotel-giappone-2027/
 
 - `index.html`: itinerario, con una tappa per città
-- `osaka.html`: pagina degli hotel di Osaka
+- `osaka.html`, `hiroshima.html`: pagine degli hotel
 - `citta.js`: costruisce la pagina di una città (lista, zona, prezzi, strutture tolte). Con `col:1` nei dati scrive «Colazione inclusa»
-- `citta/osaka.js`: dati di Osaka, con prezzi letti il 26 dicembre 2026
+- `citta/osaka.js`, `citta/hiroshima.js`: dati di ogni città, con prezzi letti il 26 dicembre 2026. In pagina va solo `aperte`; `fuoriZona` e `scartate` restano in archivio
 - `stile.css`: stile comune
 
 ## Aggiungere una città
