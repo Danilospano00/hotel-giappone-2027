@@ -34,7 +34,7 @@ let via=[];
 try{const s=JSON.parse(localStorage.getItem(K));if(Array.isArray(s))via=s}catch{}
 const salva=()=>{try{localStorage.setItem(K,JSON.stringify(via))}catch{}};
 const voce=x=>`<li class="row"><div><a class="n" href="${esc(x.u)}">${esc(x.n)}</a>
-<p class="d">${esc(x.letti)}${x.m?`, ${esc(x.m)} m²`:''}, voto ${esc(x.v)} (${esc(x.r.toLocaleString('it-IT',{useGrouping:'always'}))})</p>
+<p class="d">${esc(x.letti)}, voto ${esc(x.v)} (${esc(x.r.toLocaleString('it-IT',{useGrouping:'always'}))})</p>
 <p class="d">${esc(x.z)}</p>
 <p class="d">Arrivo: ${esc(x.arr)}${x.asc?', ascensore':''}</p>
 ${/Expedia|Agoda/.test(x.s)?`<p class="d">Su ${esc(x.s)} scegli la tariffa rimborsabile</p>`:''}
