@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hotel Giappone 2027</title>
+<meta name="description" content="Alloggi a confronto per quattro persone in Giappone, maggio 2027: prezzi totali, link, letti e orari di arrivo, una città per volta.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+1:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a0b0f);--ink:light-dark(#23090f,#f7e9ea);--soft:light-dark(#6d4a50,#cba9ae);--line:light-dark(#ecd9db,#45242b);--red:light-dark(#c8102e,#8f0c22);--link:light-dark(#b00d28,#ff9aa8);--tint:light-dark(#fdf1f2,#28121a);--sun:#ffd84a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "M PLUS 1","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5.2vw,52px);line-height:1.05;font-weight:800;margin:0 0 14px;max-width:17ch;text-wrap:balance}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.15;font-weight:800;margin:0 0 10px;text-wrap:balance}
+h3{font-size:20px;line-height:1.25;margin:0 0 4px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.hero{background:var(--red);color:#fff}
+.hero a{color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:end}
+.route{display:flex;overflow-x:auto;background:var(--ink);color:var(--bg);padding:0 max(5vw,16px);gap:26px;font-size:14px}
+.route span{flex:none;padding:12px 0;opacity:.72}.route .on{opacity:1;font-weight:700;border-bottom:3px solid var(--sun)}
+.bars{display:grid;gap:7px}
+.bars a{display:grid;grid-template-columns:minmax(0,11.5em) minmax(0,1fr);gap:12px;align-items:center;text-decoration:none;min-height:34px;font-size:15px;line-height:1.2}
+.bars a:hover b{text-decoration:underline}
+.bars b{font-weight:500}
+.bars i{display:block;font-style:normal;background:#ffffff38;height:30px;border-radius:2px;padding:0 9px;text-align:right;line-height:30px;font-weight:700}
+.bars .now i{background:none;outline:2px dashed #fff;outline-offset:-2px}
+.bars .top i{background:var(--sun);color:#23090f}
+.cap{font-size:14px;margin:12px 0 0;max-width:none}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3vw,44px);margin-top:26px}
+.pick>div{border-top:3px solid var(--ink);padding-top:14px;display:flex;flex-direction:column}
+.eur{font-size:clamp(40px,5vw,56px);font-weight:800;line-height:1;margin:6px 0 10px}
+.eur small{font-size:15px;font-weight:500;color:var(--soft)}
+.go{margin-top:auto;padding-top:6px;font-weight:700}
+.go a{display:inline-block;padding:10px 0;margin-right:18px}
+.tint{background:var(--tint)}
+.tools{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;margin:16px 0 8px}
+.tools label{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.tools input{width:20px;height:20px;accent-color:#c8102e;margin:0}
+select{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--soft);border-radius:4px;height:44px;padding:0 10px;max-width:100%}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.4}
+th{text-align:left;font-size:14px;font-weight:500;color:var(--soft);padding:8px 14px 8px 0;border-bottom:2px solid var(--ink);vertical-align:bottom}
+td{padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td div+div{margin-top:4px}
+td small{display:block;font-size:13.5px;color:var(--soft)}
+td a.n{font-weight:700}
+td div>a{white-space:nowrap}
+.p{font-weight:800;font-size:20px;white-space:nowrap}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+ol{padding-left:1.3em;margin:0}li{margin-bottom:10px;max-width:64ch}
+footer{font-size:14px;color:var(--soft)}
+@media(max-width:900px){.hero .in,.pick,.two{grid-template-columns:minmax(0,1fr)}h1{max-width:none}}
+@media(max-width:760px){.stack,.stack tbody{display:block}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0 3px 7.4em}.stack td::before{content:attr(data-l);float:left;width:7em;margin-left:-7.4em;color:var(--soft);font-size:13.5px}.stack td:first-child{padding-left:0}.stack td:first-child::before{display:none}.stack td:empty{display:none}.bars a{grid-template-columns:minmax(0,8.6em) minmax(0,1fr);font-size:14px}}
+</style>
+</head>
+<body>
+<nav class="route" aria-label="Tappe del viaggio" id="route"></nav>
+
+<header class="hero band"><div class="in">
+<div>
+<h1>A Osaka si scende da 96 a 79 euro, con letti veri</h1>
+<p>Due notti, dal 10 al 12 maggio 2027, un alloggio per quattro. La prenotazione attuale costa 96 € e offre quattro futon in un palazzo senza ascensore.</p>
+<p>Il volo atterra alle 21:00. Fra controlli, valigie e treno si arriva in zona Namba verso le 23, perciò ho scartato chi chiude il check-in entro le 23:30.</p>
+</div>
+<div>
+<div class="bars" id="bars"></div>
+<p class="cap">Totale per quattro persone e due notti, con cancellazione gratuita. In giallo le tre scelte, tratteggiata la prenotazione attuale.</p>
+</div>
+</div></header>
+
+<main>
+<section class="band"><div class="in">
+<h2>Tre scelte, secondo che cosa pesa di più</h2>
+<p>Io prenderei la prima: con il prezzo davanti a tutto non ha rivali. In cambio si dorme più lontano da Dotonbori rispetto a oggi.</p>
+<div class="pick">
+<div>
+<h3><a href="https://it.trip.com/hotels/detail/?cityId=219&hotelId=134772528&checkIn=2027-05-10&checkOut=2027-05-12&adult=4&crn=1&curr=EUR&locale=it-IT">Sakuragawa House</a></h3>
+<div class="eur">79 € <small>17 in meno di oggi</small></div>
+<p>La più economica. Prenderei la «Camera Ospiti» da 28 m²: due matrimoniali e finestra, un euro in più della camera base. Pulizia 9,2 e nessuna recensione negativa su 77.</p>
+<p>Si entra con un codice dalle 16 in poi. La metro Sakuragawa è a 490 m, mentre Namba dista 2 km. Si cancella gratis fino al 25 aprile.</p>
+<div class="go"><a href="https://it.trip.com/hotels/detail/?cityId=219&hotelId=134772528&checkIn=2027-05-10&checkOut=2027-05-12&adult=4&crn=1&curr=EUR&locale=it-IT">Trip.com, 79 €</a><a href="https://www.booking.com/hotel/jp/cha-inn-ying-chuan.it.html?checkin=2027-05-10&checkout=2027-05-12&group_adults=4&req_adults=4&no_rooms=1&selected_currency=EUR">Booking, 90 €</a></div>
+</div>
+<div>
+<h3><a href="https://www.expedia.it/Osaka-Hotel-Eslead-Hotel-Namba-Daikokucho.h93138271.Informazioni-Hotel?chkin=2027-05-10&chkout=2027-05-12&rm1=a4">ESLEAD Namba Ebisu West</a></h3>
+<div class="eur">116 € <small>20 in più di oggi</small></div>
+<p>La più comoda per chi arriva tardi: 5 € a testa in più di oggi. Shin-Imamiya, a 350 m, è sulla linea Nankai che viene dall'aeroporto; c'è l'ascensore e la porta si apre con un codice a qualsiasi ora.</p>
+<p>36 m², due matrimoniali e un divano letto, lavatrice e asciugatrice, pulizia 9,3 su 527 recensioni. Su Expedia va selezionata l'opzione rimborsabile, gratis fino al 6 maggio: il prezzo che compare da solo, 103 €, è quello senza rimborso.</p>
+<div class="go"><a href="https://www.expedia.it/Osaka-Hotel-Eslead-Hotel-Namba-Daikokucho.h93138271.Informazioni-Hotel?chkin=2027-05-10&chkout=2027-05-12&rm1=a4">Expedia, 116 €</a><a href="https://www.booking.com/hotel/jp/takuto-stay-namba-ebisu-west.it.html?checkin=2027-05-10&checkout=2027-05-12&group_adults=4&req_adults=4&no_rooms=1&selected_currency=EUR">Booking, 131 €</a></div>
+</div>
+<div>
+<h3><a href="https://www.airbnb.it/rooms/1446834029322222217?check_in=2027-05-10&check_out=2027-05-12&adults=4">Casa Kuromon Sakura</a></h3>
+<div class="eur">131 € <small>35 in più di oggi</small></div>
+<p>L'unica con un letto a testa. È una casa intera vicino al mercato di Kuromon: due camere e quattro singoli, Nipponbashi a quattro minuti e Namba a sette.</p>
+<p>Le camere stanno su piani diversi, quindi si fanno le scale con le valigie. Le recensioni sono solo 28, con 4,79 su 5. Si cancella gratis fino al 9 maggio, il giorno della partenza.</p>
+<div class="go"><a href="https://www.airbnb.it/rooms/1446834029322222217?check_in=2027-05-10&check_out=2027-05-12&adults=4">Airbnb, 131 €</a></div>
+</div>
+</div>
+</div></section>
+
+<section class="band tint" id="elenco"><div class="in">
+<h2>Tutte le schede aperte, con link e prezzi</h2>
+<p>Il prezzo grande è il totale con cancellazione gratuita. Sotto trovi la tariffa non rimborsabile, quando esiste. Fra gli altri siti la scritta «cancellabile» indica le tariffe controllate sulla scheda; le altre vengono dall'elenco di Agoda o Expedia, che di solito mostra il prezzo senza rimborso.</p>
+<div class="tools">
+<label><input type="checkbox" id="f-ora"> Arrivo senza limite di orario</label>
+<label><input type="checkbox" id="f-letti"> Letti veri per tutti</label>
+<label><input type="checkbox" id="f-asc"> Ascensore dichiarato</label>
+<label>Ordina per <select id="ordine"><option value="tot">prezzo</option><option value="pul">pulizia</option><option value="r">numero di recensioni</option></select></label>
+<span id="conta" aria-live="polite"></span>
+</div>
+<table class="stack"><thead><tr><th>Struttura</th><th>Due notti</th><th>Altri siti</th><th>Voto</th><th>Letti</th><th>Arrivo</th></tr></thead><tbody id="righe"></tbody></table>
+<p style="margin-top:18px">Prenotazione attuale: <a href="https://www.booking.com/hotel/jp/estate-kuromon-bekkan-d.it.html?checkin=2027-05-10&checkout=2027-05-12&group_adults=4&req_adults=4&no_rooms=1&selected_currency=EUR">Estate Kuromon Bekkan D</a>, 96,35 €. Voto 8,6 su 72 recensioni, posizione 9,9, 30 m², quattro futon, solo scale, check-in fino a mezzanotte. Rifarla oggi costerebbe 108 €.</p>
+</div></section>
+
+<section class="band"><div class="in two">
+<div>
+<h2>Scartate, con il motivo</h2>
+<table class="stack"><thead><tr><th>Struttura</th><th>Due notti</th><th>Motivo</th></tr></thead><tbody id="no"></tbody></table>
+</div>
+<div>
+<h2>Viste solo in elenco</h2>
+<p>Prezzo e voto vengono dalla pagina dei risultati. Letti, orari e condizioni di cancellazione sono da controllare sulla scheda.</p>
+<table class="stack"><thead><tr><th>Struttura</th><th>Due notti</th><th>Dati</th></tr></thead><tbody id="solo"></tbody></table>
+</div>
+</div></section>
+
+<section class="band tint"><div class="in two">
+<div>
+<h2>Come cambiare la prenotazione</h2>
+<ol>
+<li>Si prenota prima il nuovo alloggio, con cancellazione gratuita.</li>
+<li>Alla conferma si annulla Estate Kuromon Bekkan D, gratis fino al 10 marzo 2027 alle 23:59 ora giapponese. Dal giorno dopo la penale è di 12.706 yen, circa 73 €.</li>
+<li>Si scrive alla struttura che l'arrivo è fra le 23 e mezzanotte e si chiede conferma del codice d'accesso.</li>
+<li>Qualche giorno prima dell'addebito si ricontrolla il prezzo. Per Sakuragawa House l'addebito è il 23 aprile.</li>
+</ol>
+</div>
+<div>
+<h2>Che cosa ho letto, sito per sito</h2>
+<table class="stack"><thead><tr><th>Sito</th><th>Lettura</th></tr></thead><tbody>
+<tr><td>Booking</td><td>Le 120 più economiche in zona Namba con voto da 8, bagno privato e cancellazione gratuita; 30 schede aperte. Prezzi Genius 3</td></tr>
+<tr><td>Airbnb</td><td>221 alloggi interi con cancellazione gratuita, 6 schede aperte</td></tr>
+<tr><td>Trip.com</td><td>149 strutture con voto da 8 e cancellazione gratuita. Prezzi Diamond; 3 schede aperte</td></tr>
+<tr><td>Agoda</td><td>174 strutture a Namba con voto da 8, senza login, e 5 schede aperte. Totale ricavato dal prezzo per notte</td></tr>
+<tr><td>Expedia</td><td>100 strutture, senza login, e 4 schede con le tariffe cancellabili</td></tr>
+<tr><td>Rakuten</td><td>Le 30 più economiche su 410, senza aprire le schede. Nessuna batte Booking o Trip.com</td></tr>
+<tr><td><a href="https://www.hostelworld.com/pwa/s?q=Osaka,%20Japan&country=Japan&city=Osaka&type=city&id=1420&from=2027-05-10&to=2027-05-12&guests=4&page=1">Hostelworld</a></td><td>41 ostelli. Nessun appartamento, quindi fuori dalla vostra prima preferenza</td></tr>
+<tr><td>Jalan</td><td>Non letto: il sito rispondeva con una pagina di errore</td></tr>
+</tbody></table>
+</div>
+</div></section>
+</main>
+<footer class="band"><div class="in">Prezzi letti il 26 dicembre 2026: cambiano, e senza lo stesso login possono essere più alti. In alcune strutture si aggiunge la tassa di soggiorno, da pagare sul posto. Gli yen sono convertiti a 173 per euro.</div></footer>
+
+<script src="citta/osaka.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i), D=window.OSAKA;
+$('route').innerHTML=[['Osaka','10-12 maggio',1],['Kurashiki','12-13, prenotata'],['Hiroshima','13-15'],['Kyoto','15-19'],['Hakone','19-20'],['Kawaguchiko','20-22'],['Tokyo','22-26']].map(([c,d,o])=>`<span class="${o?'on':''}">${c} ${d}</span>`).join('');
+const pick=['Sakuragawa House','ESLEAD Namba Ebisu West','Casa Kuromon Sakura'];
+const mostra=['Sakuragawa House','ANAHA Naniwa Nibankan','e-stay ebisu','Casa 911 Shinsaibashi','Apartment Hotel 11 Hanazono 1','Rest Collection Daikokucho','ESLEAD Namba Ebisu West','Casa Kuromon Sakura','ESLEAD Nipponbashi'];
+const B=[...D.aperte.filter(x=>mostra.includes(x.n)),{n:'Oggi: Estate Kuromon',tot:96,u:'https://www.booking.com/hotel/jp/estate-kuromon-bekkan-d.it.html?checkin=2027-05-10&checkout=2027-05-12&group_adults=4&req_adults=4&no_rooms=1&selected_currency=EUR',now:1}].sort((a,b)=>a.tot-b.tot);
+$('bars').innerHTML=B.map(x=>`<a href="${x.u}" class="${x.now?'now':pick.includes(x.n)?'top':''}"><b>${x.n}</b><i style="width:${x.tot/131*100}%">${x.tot} €</i></a>`).join('');
+const riga=x=>`<tr><td data-l="Struttura"><a class="n" href="${x.u}">${x.n}</a><small>${x.z}</small>${x.nota?`<small>${x.nota}</small>`:''}</td>
+<td data-l="Due notti"><span class="p">${x.tot} €</span><small>${x.s}, gratis fino al ${x.fino}</small>${x.nr?`<small>${x.nr} € non rimborsabile</small>`:''}</td>
+<td data-l="Altri siti">${x.alt.map(([s,p,u,c])=>`<div><a href="${u}">${s} ${p} €</a>${c?' <small>cancellabile</small>':''}</div>`).join('')}</td>
+<td data-l="Voto">${x.v}<small>${x.r.toLocaleString('it-IT',{useGrouping:'always'})} rec.</small>${x.pul?`<small>pulizia ${x.pul.toFixed(1).replace('.',',')}</small>`:''}</td>
+<td data-l="Letti">${x.letti}${x.m?`<small>${x.m} m²</small>`:''}</td>
+<td data-l="Arrivo">${x.arr}${x.asc?'<small>ascensore</small>':''}</td></tr>`;
+const draw=()=>{
+ const k=$('ordine').value;
+ const L=D.aperte.filter(x=>(!$('f-ora').checked||x.arrivo==='ok')&&(!$('f-letti').checked||x.veri)&&(!$('f-asc').checked||x.asc)).sort((a,b)=>k==='tot'?a.tot-b.tot:(b[k]||0)-(a[k]||0));
+ $('righe').innerHTML=L.map(riga).join('');
+ $('conta').textContent=L.length===1?'1 struttura':L.length+' strutture';
+};
+['f-ora','f-letti','f-asc','ordine'].forEach(i=>$(i).addEventListener('change',draw));
+draw();
+const corta=([n,u,s,p,t])=>`<tr><td data-l="Struttura"><a class="n" href="${u}">${n}</a><small>${s}</small></td><td data-l="Due notti" style="white-space:nowrap">${p} €</td><td data-l="Note">${t}</td></tr>`;
+$('no').innerHTML=D.scartate.map(corta).join('');
+$('solo').innerHTML=D.elenco.map(corta).join('');
+}
+</script>
+</body>
+</html>
