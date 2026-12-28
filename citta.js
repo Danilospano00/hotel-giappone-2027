@@ -34,6 +34,7 @@ const salva=()=>{try{localStorage.setItem(K,JSON.stringify(via))}catch{}};
 const voce=x=>`<li class="row"><div><a class="n" href="${esc(x.u)}">${esc(x.n)}</a>
 ${x.z===x.area?'':`<p class="d">${esc(x.z)}</p>`}
 ${x.col?`<p class="d">Colazione inclusa</p>`:''}
+${x.com?`<p class="d">Bagno in comune</p>`:''}
 ${/Expedia|Agoda/.test(x.s)?`<p class="d">Su ${esc(x.s)} scegli la tariffa rimborsabile</p>`:''}
 ${x.alt.length?`<p class="d alt">${x.alt.map(([s,p,u])=>`<a href="${esc(u)}">${esc(s)} ${esc(p)} € totale</a>`).join('')}</p>`:''}</div>
 <div class="p"><b>${prezzo(x.tot)}</b><span class="q"><small>${esc(x.s)}</small><small>gratis fino ${al(esc(x.fino))}</small></span></div>
