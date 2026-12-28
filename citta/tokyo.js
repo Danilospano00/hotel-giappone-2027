@@ -1,6 +1,8 @@
-// Tokyo, zona Shinjuku, 21-26 maggio 2027, 4 adulti, 5 notti. Prezzi totali in euro letti il 26 dicembre 2026.
+// Tokyo, zone Nakano, Asakusa e Ikebukuro, 21-26 maggio 2027, 4 adulti, 5 notti. Prezzi totali in euro letti il 28 dicembre 2026.
+// foto = giudizio da 1 a 10 sulle foto della scheda: in aperte solo da 7,5 in su, senza lamentele ripetute su sporco, odori o insetti.
+// shinjuku: prima ricerca del 26 dicembre 2026, archivio non mostrato in pagina.
 // tot = prezzo con cancellazione gratuita entro "fino", ultimo giorno utile (Booking scrive "prima del giorno X": qui va il giorno precedente).
-// aperte: bagno privato, voto 8 o più, vicino a una stazione. staz = metri in linea d'aria dalla stazione di Shinjuku.
+// aperte: bagno privato, voto 8 o più. staz = metri in linea d'aria dalla stazione di Shinjuku.
 // alt: [sito, prezzo, link, 1 se la tariffa è cancellabile e verificata sulla scheda].
 // In pagina: nome, prezzi, scadenza, zona, colazione (col:1). Il resto è solo archivio.
 {
@@ -16,6 +18,15 @@ nome: 'Tokyo',
 quando: '21-26 maggio 2027, 5 notti, 4 persone',
 notti: 5,
 aperte: [
+{n:"JoyInn Nakano 201", s:"Trip.com", u:T(136673442), v:"9,9", r:27, pul:9.9, m:"32", letti:"1 matrimoniale, 1 divano letto", tot:594, fino:"7 maggio", z:"Nakano", foto:8, nota:"Recensioni importate, testi non leggibili. Due persone sul divano letto", alt:[]},
+{n:"Living Life in Asakusa, appartamento DH", s:"Airbnb", u:A("1533516544849778564"), v:"4,95/5", r:141, pul:4.9, m:"28", letti:"1 matrimoniale, 1 singolo, 1 divano letto", tot:618, fino:"7 maggio", z:"Asakusa", foto:8, nota:"3º o 4º piano senza ascensore. Un ospite: metro a 18 minuti a piedi, rumori dalle scale", alt:[["Booking",631,B("living-life-in-asakusa"),1]]},
+{n:"Hotel Amanek Asakusa Sakurabashi, due doppie", s:"Expedia", u:X("Hotel-Amanek-Asakusa-Sakurabashi.h117528004").replace("rm1=a4","rm1=a2&rm2=a2"), v:"8,6", r:44, pul:9.0, m:"13", letti:"1 matrimoniale per camera", tot:694, fino:"17 maggio", z:"Asakusa", foto:7.5, nota:"Hotel del 2025 con ascensore, camere piccole. Trip.com 9,0 con 149 recensioni, Agoda 8,7 con 1.517. Una recensione di ottobre 2026: odore di muffa", alt:[]},
+{n:"Casa in legno vicino a Nakano", s:"Airbnb", u:A("1569243975246427781"), v:"5,0/5", r:20, pul:5.0, letti:"2 matrimoniali", tot:714, fino:"21 aprile", z:"Higashi-Koenji, accanto a Nakano", foto:9, nota:"Atrio condiviso con chi ospita, poco rumore dopo le 20. Metro a 6 minuti, Shinjuku diretta", alt:[]},
+{n:"LENOWA G, piano alto", s:"Airbnb", u:A("1761303866720031072"), v:"4,94/5", r:70, pul:5.0, m:"25", letti:"2 matrimoniali, 1 divano letto", tot:724, fino:"7 maggio", z:"Asakusa", foto:9, nota:"Unità GHB, GLB o GLA. Evitare il piano terra (G1B, 661). Senza ascensore, stazione a 13-17 minuti", alt:[]},
+{n:"Seongchae, appartamento 401", s:"Airbnb", u:A("1479971455412763340"), v:"4,83/5", r:65, pul:4.8, letti:"6 letti in 2 camere", tot:759, fino:"16 maggio", z:"Shin-Nakano", foto:9, nota:"Metro a 2 minuti, Shinjuku diretta. 2 docce e 2 WC", alt:[]},
+{n:"Dear Cosmo Minami Ikebukuro", s:"Airbnb", u:A("1496950161453268308"), v:"4,85/5", r:343, pul:4.9, m:"22", letti:"2 letti", tot:772, fino:"21 aprile", z:"Ikebukuro", foto:8.5, nota:"Stazione a 6 minuti. Una recensione da 2 stelle: letti rigidi, treni al mattino, corrente saltata", alt:[]}
+],
+shinjuku: [
 {n:"WY House Shinjuku Kabukicho", s:"Booking", u:B("lj-star-shinjuku"), v:"8,1", r:7, pul:8.8, m:"22", letti:"2 matrimoniali", tot:590, fino:"21 marzo", z:"Kabukicho, nord-est della stazione", metro:"Higashi-Shinjuku 392 m", staz:864, nota:"Solo 7 recensioni. Addebito dal 20 marzo", alt:[]},
 {n:"Suite moderna a Shinjuku", s:"Airbnb", u:A("973323050063403966"), v:"4,83/5", r:52, pul:4.7, letti:"1 matrimoniale, 1 letto basso", tot:601, fino:"21 aprile", z:"Higashi-Shinjuku, nord-est della stazione", metro:"Higashi-Shinjuku 379 m", staz:1122, nota:"Senza ascensore. Una recensione: perfetto per 2, non per 4", alt:[]},
 {n:"Sakura Cross Hotel Shinjuku East", s:"Booking", u:B("sakura-cross-shinjuku-east"), v:"8,3", r:852, pul:8.5, m:"17", letti:"1 matrimoniale, 1 divano letto", tot:654, fino:"20 aprile", z:"Higashi-Shinjuku, est della stazione", metro:"Higashi-Shinjuku 437 m", staz:1408, nota:"Addebito dal 19 aprile. A 619 euro senza rimborso", alt:[]},
@@ -32,6 +43,16 @@ aperte: [
 {n:"GLOU Higashi Shinjuku, due doppie", s:"Trip.com", u:T(41589318,2), v:"8,6", r:49, pul:8.5, m:"9", letti:"1 matrimoniale piccolo per camera", tot:901, fino:"15 maggio", z:"Higashi-Shinjuku, nord-est della stazione", metro:"Higashi-Shinjuku 55 m", staz:1219, nota:"Addebito 13 maggio. Su Booking 8,1 con 1.526 recensioni", alt:[["Booking",1028,B("glou-dong-xin-su",2),1]]}
 ],
 fuoriZona: [
+["HomeNest Asakusa 45m",B("67apartment-askusa"),"Booking",702,"Scarafaggi e pavimenti sporchi nelle recensioni del 2026"],
+["Louis Stage Iriya",B("yi-you-louis-stage-iriya"),"Booking",627,"Sporco e cattivo odore in più recensioni"],
+["Louis Stage Asakusa II",G("louis-stage-asakusa-ii").replace("/hotel/tokyo-jp","/hotel/all/taito-ku-jp"),"Agoda",530,"Foto da 7, 4º piano senza ascensore, lavatrice che perde"],
+["ARstay Ikebukuro",B("arstay-ikebukuro-li-dao-qu"),"Booking",522,"Odore dagli scarichi in 2 recensioni su 13"],
+["Fangfun3 Ikebukuro",A("1275039709290025473"),"Airbnb",747,"Insetti su un letto, stazione a 17 minuti"],
+["ZenHOMES Shin-Nakano 301",A("1267845101109470587"),"Airbnb",664,"Foto da 7, acqua calda che finisce presto"],
+["JoyInn Nakano 102",A("1214324978407562755"),"Airbnb",581,"Foto da 7, un letto in cucina"],
+["Isshuku Ryokan Kotobuki",T(126720640),"Trip.com",579,"Foto da 8, ma si cancella gratis solo per 4 ore"],
+["House Ikebukuro",T(686633),"Trip.com",551,"18 metri quadri, 4 futon, muffa nelle recensioni"],
+["Asakusa Hanabi Mercure",T(134112864),"Trip.com",633,"13 metri quadri in quattro, muffa"],
 ["LJ Strar House Kabukicho",B("lj-strar-house-kabukicho"),"Booking",558,"Pulizia 7,7, 18 metri quadri in quattro"],
 ["Monolocale Nishi-Shinjuku 4-chome",A("1147604135880258023"),"Airbnb",635,"Indirizzo incerto: a un ospite ne è stato dato un altro dopo la prenotazione"],
 ["冠京ホテル",B("guan-jing-hoteru"),"Booking",487,"Bagno in comune, non rimborsabile"],
