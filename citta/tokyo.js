@@ -1,30 +1,32 @@
-// Tokyo, zone Nakano, Asakusa e Ikebukuro, 21-26 maggio 2027, 4 adulti, 5 notti. Prezzi totali in euro letti il 28 dicembre 2026.
+// Tokyo, zone Nakano, Asakusa e Ikebukuro, 21-25 maggio 2027, 4 adulti, 4 notti. Prezzi totali in euro letti il 28 dicembre 2026.
 // foto = giudizio da 1 a 10 sulle foto della scheda: in aperte solo da 7,5 in su, senza lamentele ripetute su sporco, odori o insetti.
 // shinjuku: prima ricerca del 26 dicembre 2026, archivio non mostrato in pagina.
+// I prezzi di shinjuku e fuoriZona sono per 5 notti, 21-26 maggio. L'ultima notte, 25-26, è prenotata a Haneda.
 // tot = prezzo con cancellazione gratuita entro "fino", ultimo giorno utile (Booking scrive "prima del giorno X": qui va il giorno precedente).
 // aperte: bagno privato, voto 8 o più. staz = metri in linea d'aria dalla stazione di Shinjuku.
 // alt: [sito, prezzo, link, 1 se la tariffa è cancellabile e verificata sulla scheda].
 // In pagina: nome, prezzi, scadenza, zona, colazione (col:1). Il resto è solo archivio.
 {
-const B = (s,c=1) => `https://www.booking.com/hotel/jp/${s}.it.html?checkin=2027-05-21&checkout=2027-05-26&group_adults=4&req_adults=4&no_rooms=${c}&selected_currency=EUR`;
-const A = i => `https://www.airbnb.it/rooms/${i}?check_in=2027-05-21&check_out=2027-05-26&adults=4`;
-const T = (i,c=1) => `https://it.trip.com/hotels/detail/?cityId=228&hotelId=${i}&checkIn=2027-05-21&checkOut=2027-05-26&adult=4&crn=${c}&curr=EUR&locale=it-IT`;
-const G = (p,c=1) => `https://www.agoda.com/it-it/${p}/hotel/tokyo-jp.html?checkIn=2027-05-21&los=5&adults=4&rooms=${c}&currency=EUR`;
-const X = p => `https://www.expedia.it/Tokyo-Hotel-${p}.Informazioni-Hotel?chkin=2027-05-21&chkout=2027-05-26&rm1=a4&currency=EUR`;
+const B = (s,c=1) => `https://www.booking.com/hotel/jp/${s}.it.html?checkin=2027-05-21&checkout=2027-05-25&group_adults=4&req_adults=4&no_rooms=${c}&selected_currency=EUR`;
+const A = i => `https://www.airbnb.it/rooms/${i}?check_in=2027-05-21&check_out=2027-05-25&adults=4`;
+const T = (i,c=1) => `https://it.trip.com/hotels/detail/?cityId=228&hotelId=${i}&checkIn=2027-05-21&checkOut=2027-05-25&adult=4&crn=${c}&curr=EUR&locale=it-IT`;
+const G = (p,c=1) => `https://www.agoda.com/it-it/${p}/hotel/tokyo-jp.html?checkIn=2027-05-21&los=4&adults=4&rooms=${c}&currency=EUR`;
+const X = p => `https://www.expedia.it/Tokyo-Hotel-${p}.Informazioni-Hotel?chkin=2027-05-21&chkout=2027-05-25&rm1=a4&currency=EUR`;
 
 window.CITTA = {
 id: 'tokyo',
 nome: 'Tokyo',
-quando: '21-26 maggio 2027, 5 notti, 4 persone',
-notti: 5,
+quando: '21-25 maggio 2027, 4 notti, 4 persone',
+notti: 4,
+attuale: {n:'Toyoko Inn Tokyo Haneda Airport No.2', u:'https://www.booking.com/hotel/jp/toyoko-inn-tokyo-haneda-airport-no2.it.html?checkin=2027-05-25&checkout=2027-05-26&group_adults=4&req_adults=4&no_rooms=2&selected_currency=EUR', s:'Booking', tot:157, notti:1, righe:['Ultima notte, 25-26 maggio','Haneda, due doppie','Colazione inclusa','Si annulla gratis fino al 23 maggio']},
 aperte: [
-{n:"JoyInn Nakano 201", s:"Trip.com", u:T(136673442), v:"9,9", r:27, pul:9.9, m:"32", letti:"1 matrimoniale, 1 divano letto", tot:594, fino:"7 maggio", z:"Nakano", foto:8, nota:"Recensioni importate, testi non leggibili. Due persone sul divano letto", alt:[]},
-{n:"Living Life in Asakusa, appartamento DH", s:"Airbnb", u:A("1533516544849778564"), v:"4,95/5", r:141, pul:4.9, m:"28", letti:"1 matrimoniale, 1 singolo, 1 divano letto", tot:618, fino:"7 maggio", z:"Asakusa", foto:8, nota:"3º o 4º piano senza ascensore. Un ospite: metro a 18 minuti a piedi, rumori dalle scale", alt:[["Booking",631,B("living-life-in-asakusa"),1]]},
-{n:"Hotel Amanek Asakusa Sakurabashi, due doppie", s:"Expedia", u:X("Hotel-Amanek-Asakusa-Sakurabashi.h117528004").replace("rm1=a4","rm1=a2&rm2=a2"), v:"8,6", r:44, pul:9.0, m:"13", letti:"1 matrimoniale per camera", tot:694, fino:"17 maggio", z:"Asakusa", foto:7.5, nota:"Hotel del 2025 con ascensore, camere piccole. Trip.com 9,0 con 149 recensioni, Agoda 8,7 con 1.517. Una recensione di ottobre 2026: odore di muffa", alt:[]},
-{n:"Casa in legno vicino a Nakano", s:"Airbnb", u:A("1569243975246427781"), v:"5,0/5", r:20, pul:5.0, letti:"2 matrimoniali", tot:714, fino:"21 aprile", z:"Higashi-Koenji, accanto a Nakano", foto:9, nota:"Atrio condiviso con chi ospita, poco rumore dopo le 20. Metro a 6 minuti, Shinjuku diretta", alt:[]},
-{n:"LENOWA G, piano alto", s:"Airbnb", u:A("1761303866720031072"), v:"4,94/5", r:70, pul:5.0, m:"25", letti:"2 matrimoniali, 1 divano letto", tot:724, fino:"7 maggio", z:"Asakusa", foto:9, nota:"Unità GHB, GLB o GLA. Evitare il piano terra (G1B, 661). Senza ascensore, stazione a 13-17 minuti", alt:[]},
-{n:"Seongchae, appartamento 401", s:"Airbnb", u:A("1479971455412763340"), v:"4,83/5", r:65, pul:4.8, letti:"6 letti in 2 camere", tot:759, fino:"16 maggio", z:"Shin-Nakano", foto:9, nota:"Metro a 2 minuti, Shinjuku diretta. 2 docce e 2 WC", alt:[]},
-{n:"Dear Cosmo Minami Ikebukuro", s:"Airbnb", u:A("1496950161453268308"), v:"4,85/5", r:343, pul:4.9, m:"22", letti:"2 letti", tot:772, fino:"21 aprile", z:"Ikebukuro", foto:8.5, nota:"Stazione a 6 minuti. Una recensione da 2 stelle: letti rigidi, treni al mattino, corrente saltata", alt:[]}
+{n:"JoyInn Nakano 201", s:"Trip.com", u:T(136673442), v:"9,9", r:27, pul:9.9, m:"32", letti:"1 matrimoniale, 1 divano letto", tot:483, fino:"7 maggio", z:"Nakano", foto:8, nota:"Recensioni importate, testi non leggibili. Due persone sul divano letto", alt:[]},
+{n:"Living Life in Asakusa, appartamento DH", s:"Airbnb", u:A("1533516544849778564"), v:"4,95/5", r:141, pul:4.9, m:"28", letti:"1 matrimoniale, 1 singolo, 1 divano letto", tot:522, fino:"7 maggio", z:"Asakusa", foto:8, nota:"3º o 4º piano senza ascensore. Un ospite: metro a 18 minuti a piedi, rumori dalle scale", alt:[["Booking",536,B("living-life-in-asakusa"),1]]},
+{n:"Hotel Amanek Asakusa Sakurabashi, due doppie", s:"Expedia", u:X("Hotel-Amanek-Asakusa-Sakurabashi.h117528004").replace("rm1=a4","rm1=a2&rm2=a2"), v:"8,6", r:44, pul:9.0, m:"13", letti:"1 matrimoniale per camera", tot:555, fino:"17 maggio", z:"Asakusa", foto:7.5, nota:"Hotel del 2025 con ascensore, camere piccole. Trip.com 9,0 con 149 recensioni, Agoda 8,7 con 1.517. Una recensione di ottobre 2026: odore di muffa", alt:[]},
+{n:"Casa in legno vicino a Nakano", s:"Airbnb", u:A("1569243975246427781"), v:"5,0/5", r:20, pul:5.0, letti:"2 matrimoniali", tot:585, fino:"21 aprile", z:"Higashi-Koenji, accanto a Nakano", foto:9, nota:"Atrio condiviso con chi ospita, poco rumore dopo le 20. Metro a 6 minuti, Shinjuku diretta", alt:[]},
+{n:"LENOWA G, piano alto", s:"Airbnb", u:A("1761303866720031072"), v:"4,94/5", r:70, pul:5.0, m:"25", letti:"2 matrimoniali, 1 divano letto", tot:615, fino:"7 maggio", z:"Asakusa", foto:9, nota:"Unità GHB, GLB o GLA. Evitare il piano terra (G1B, 563). Senza ascensore, stazione a 13-17 minuti", alt:[]},
+{n:"Seongchae, appartamento 401", s:"Airbnb", u:A("1479971455412763340"), v:"4,83/5", r:65, pul:4.8, letti:"6 letti in 2 camere", tot:634, fino:"16 maggio", z:"Shin-Nakano", foto:9, nota:"Metro a 2 minuti, Shinjuku diretta. 2 docce e 2 WC", alt:[]},
+{n:"Dear Cosmo Minami Ikebukuro", s:"Airbnb", u:A("1496950161453268308"), v:"4,85/5", r:343, pul:4.9, m:"22", letti:"2 letti", tot:616, fino:"21 aprile", z:"Ikebukuro", foto:8.5, nota:"Stazione a 6 minuti. Una recensione da 2 stelle: letti rigidi, treni al mattino, corrente saltata", alt:[]}
 ],
 shinjuku: [
 {n:"WY House Shinjuku Kabukicho", s:"Booking", u:B("lj-star-shinjuku"), v:"8,1", r:7, pul:8.8, m:"22", letti:"2 matrimoniali", tot:590, fino:"21 marzo", z:"Kabukicho, nord-est della stazione", metro:"Higashi-Shinjuku 392 m", staz:864, nota:"Solo 7 recensioni. Addebito dal 20 marzo", alt:[]},

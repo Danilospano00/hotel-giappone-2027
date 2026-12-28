@@ -5,7 +5,7 @@ const $=i=>document.getElementById(i);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const al=g=>(/^(8|11) /.test(g)?'all’':'al ')+g;
 const a=C.attuale;
-const prezzo=t=>{const n=t/C.notti;return `<span>${esc(t)} € <i>totale</i></span><small>${n.toLocaleString('it-IT',{minimumFractionDigits:Number.isInteger(n)?0:2,maximumFractionDigits:2})} € a notte</small>`};
+const prezzo=(t,notti=C.notti)=>{const n=t/notti;return `<span>${esc(t)} € <i>totale</i></span><small>${n.toLocaleString('it-IT',{minimumFractionDigits:Number.isInteger(n)?0:2,maximumFractionDigits:2})} € a notte</small>`};
 
 document.body.insertAdjacentHTML('afterbegin',`<header><div class="in">
 <a class="back" href="index.html"><span aria-hidden="true">←</span>Itinerario</a>
@@ -13,7 +13,7 @@ document.body.insertAdjacentHTML('afterbegin',`<header><div class="in">
 <p>${esc(C.quando)}</p>
 ${a?`<div class="now row">
 <div><small>Prenotato adesso</small><br><a class="n" href="${esc(a.u)}">${esc(a.n)}</a></div>
-<div class="p">${prezzo(a.tot)}<small>${esc(a.s)}</small></div>
+<div class="p">${prezzo(a.tot,a.notti)}<small>${esc(a.s)}</small></div>
 <div class="tutta">${a.righe.map(r=>`<p class="d">${esc(r)}</p>`).join('')}</div>
 </div>`:''}
 </div></header>
