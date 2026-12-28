@@ -1,4 +1,4 @@
-// Tokyo, zone Ueno, Shibuya, Asakusa, Nakano e Ikebukuro, 21-25 maggio 2027, 4 adulti, 4 notti. Prezzi totali in euro letti il 28 dicembre 2026.
+// Tokyo, zone Ueno, Asakusa, Nakano e Ikebukuro, al massimo 160 euro a notte, 21-25 maggio 2027, 4 adulti, 4 notti. Prezzi totali in euro letti il 28 dicembre 2026.
 // foto = giudizio da 1 a 10 sulle foto della scheda: in aperte solo da 7,5 in su, senza lamentele ripetute su sporco, odori o insetti.
 // shinjuku: prima ricerca del 26 dicembre 2026, archivio non mostrato in pagina.
 // I prezzi di shinjuku e fuoriZona sono per 5 notti, 21-26 maggio, salvo dove è scritto 4 notti. L'ultima notte, 25-26, è prenotata a Haneda.
@@ -20,7 +20,7 @@ nome: 'Tokyo',
 quando: '21-25 maggio 2027, 4 notti, 4 persone',
 notti: 4,
 attuale: {n:'Toyoko Inn Tokyo Haneda Airport No.2', u:'https://www.booking.com/hotel/jp/toyoko-inn-tokyo-haneda-airport-no2.it.html?checkin=2027-05-25&checkout=2027-05-26&group_adults=4&req_adults=4&no_rooms=2&selected_currency=EUR', s:'Booking', tot:157, notti:1, righe:['Ultima notte, 25-26 maggio','Haneda, due doppie','Colazione inclusa','Si annulla gratis fino al 23 maggio']},
-zone: ['Ueno','Shibuya','Asakusa','Nakano','Ikebukuro'],
+zone: ['Ueno','Asakusa','Nakano','Ikebukuro'],
 aperte: [
 {n:"W-inns Shin-Okachimachi 1F", area:"Ueno", s:"Booking", u:B("w-inns-shin-okachimachi1f"), v:"9,8", r:8, pul:9.7, m:"30", letti:"2 matrimoniali", tot:505, fino:"6 maggio", z:"Shin-Okachimachi", foto:8, nota:"Monolocale al piano terra. Solo 8 recensioni, su Airbnb 5,0 con 12", alt:[["Agoda",504,G("w-inns-shin-okachimachi-1f").replace("/hotel/tokyo-jp","/hotel/all/taito-ku-jp"),1]]},
 {n:"Appartamento alla stazione di Iriya", area:"Ueno", s:"Airbnb", u:A("1609491820376429460"), v:"4,87/5", r:31, pul:4.9, letti:"2 matrimoniali", tot:517, fino:"21 aprile", z:"Iriya", foto:8, nota:"Metro a 1 minuto. Un ospite: solo asciugamani usa e getta, poco spazio per i vestiti", alt:[]},
@@ -28,11 +28,6 @@ aperte: [
 {n:"Ark Hotel (アークホテル)", area:"Ueno", s:"Booking", u:B("akuhoteru"), v:"8,7", r:9, pul:9.4, m:"30", letti:"2 matrimoniali", tot:581, fino:"15 maggio", z:"Iriya", foto:9, nota:"Appartamento nuovo. Senza ascensore, può capitare il 4º piano. Solo 9 recensioni", alt:[]},
 {n:"Taito City Negishi 2LDK", area:"Ueno", s:"Agoda", u:G("taito-city-negishi-2ldk").replace("/hotel/tokyo-jp","/hotel/all/taito-ku-jp"), v:"9,3", r:21, pul:10, letti:"2 matrimoniali in 2 camere", tot:620, fino:"6 maggio", z:"Negishi", foto:8, nota:"Casetta su due piani, Iriya a 440 m, Ueno a 1.350 m", alt:[]},
 {n:"Habitation Tsubasa 201", area:"Ueno", s:"Airbnb", u:A("1558508118581648838"), v:"4,93/5", r:69, pul:4.9, m:"43", letti:"2 futon, 1 divano letto", tot:638, fino:"20 maggio", z:"Shin-Okachimachi", foto:9, nota:"Salotto e camera separati. Scale ripide senza ascensore", alt:[]},
-{n:"Love Tokyo Nezu Cozy House", area:"Ueno", s:"Booking", u:B("gen-jin-gao-qiao-biru"), v:"9,4", r:22, pul:9.5, m:"35", letti:"2 matrimoniali", tot:655, fino:"6 maggio", z:"Nezu", foto:9, nota:"Metro a 2 minuti, ascensore. Vetri sottili, si sente la strada", alt:[["Agoda",652,G("h97701676").replace("/hotel/tokyo-jp","/hotel/all/tokyo-jp"),1]]},
-{n:"Zen Hotel Ueno", area:"Ueno", s:"Airbnb", u:A("1811363296123326949"), v:"5,0/5", r:7, pul:5.0, m:"29", letti:"2 matrimoniali affiancati", tot:691, fino:"21 aprile", z:"Okachimachi", foto:9.5, nota:"Aperto a novembre 2026, ascensore, JR Okachimachi a 5 minuti. Solo 7 recensioni", alt:[]},
-{n:"JR Shibuya, 8 minuti a piedi", area:"Shibuya", s:"Booking", u:B("jrse-gu-zhan-bu-xing-8fen-zui-jin-che-zhan-bu-xing-4fen-mian-fei-wifizhi-da-dong"), v:"9,5", r:10, pul:9.7, m:"21", letti:"2 matrimoniali", tot:727, fino:"20 aprile", z:"Dogenzaka", foto:8, nota:"In mezzo ai locali: gente in strada di notte. Poco spazio per le valigie. Agoda 8,4 con 49 recensioni", alt:[["Agoda",724,G("jr-8-4-wifi").replace("/hotel/tokyo-jp","/hotel/all/tokyo-jp"),1]]},
-{n:"Appartamento a 3 minuti da Shibuya", area:"Shibuya", s:"Airbnb", u:A("46266480"), v:"4,67/5", r:15, pul:4.5, letti:"2 matrimoniali", tot:843, fino:"16 maggio", z:"Shinsen", foto:8, nota:"3º piano con ascensore. Bagno molto piccolo", alt:[]},
-{n:"Casa a Komaba", area:"Shibuya", s:"Airbnb", u:A("1093934317316519877"), v:"4,95/5", r:147, pul:4.9, m:"40", letti:"1 matrimoniale, 3 singoli", tot:844, fino:"21 aprile", z:"Komaba, 2 fermate da Shibuya", foto:9, nota:"Treno a 4 minuti. Rampa ripida, bagno piccolo, si sente passare il treno", alt:[]},
 {n:"Appartamento Nishi-Asakusa TT0595", area:"Asakusa", s:"Booking", u:B("nishiasakusa-taito-city"), v:"8,7", r:14, pul:9.1, m:"28", letti:"2 matrimoniali, 1 divano letto", tot:519, fino:"20 aprile", z:"Nishi-Asakusa", foto:8, nota:"Su Booking si chiama Nishiasakusa Hostel. Scale interne ripide, scaldabagno che si riavvia", alt:[]},
 {n:"JoyInn Nakano 201", area:"Nakano", s:"Trip.com", u:T(136673442), v:"9,9", r:27, pul:9.9, m:"32", letti:"1 matrimoniale, 1 divano letto", tot:483, fino:"7 maggio", z:"Nakano", foto:8, nota:"Recensioni importate, testi non leggibili. Due persone sul divano letto", alt:[]},
 {n:"Living Life in Asakusa, appartamento DH", area:"Asakusa", s:"Airbnb", u:A("1533516544849778564"), v:"4,95/5", r:141, pul:4.9, m:"28", letti:"1 matrimoniale, 1 singolo, 1 divano letto", tot:522, fino:"7 maggio", z:"Asakusa", foto:8, nota:"3º o 4º piano senza ascensore. Un ospite: metro a 18 minuti a piedi, rumori dalle scale", alt:[["Booking",536,B("living-life-in-asakusa"),1]]},
@@ -59,6 +54,11 @@ shinjuku: [
 {n:"GLOU Higashi Shinjuku, due doppie", s:"Trip.com", u:T(41589318,2), v:"8,6", r:49, pul:8.5, m:"9", letti:"1 matrimoniale piccolo per camera", tot:901, fino:"15 maggio", z:"Higashi-Shinjuku, nord-est della stazione", metro:"Higashi-Shinjuku 55 m", staz:1219, nota:"Addebito 13 maggio. Su Booking 8,1 con 1.526 recensioni", alt:[["Booking",1028,B("glou-dong-xin-su",2),1]]}
 ],
 fuoriZona: [
+["Love Tokyo Nezu Cozy House",B("gen-jin-gao-qiao-biru"),"Booking",655,"Ueno, 4 notti: oltre 160 euro a notte, tolto il 28 dicembre 2026"],
+["Zen Hotel Ueno",A("1811363296123326949"),"Airbnb",691,"Ueno, 4 notti: oltre 160 euro a notte, tolto il 28 dicembre 2026"],
+["JR Shibuya, 8 minuti a piedi",B("jrse-gu-zhan-bu-xing-8fen-zui-jin-che-zhan-bu-xing-4fen-mian-fei-wifizhi-da-dong"),"Booking",727,"Shibuya, 4 notti: oltre 160 euro a notte, tolto il 28 dicembre 2026"],
+["Appartamento a 3 minuti da Shibuya",A("46266480"),"Airbnb",843,"Shibuya, 4 notti: oltre 160 euro a notte, tolto il 28 dicembre 2026"],
+["Casa a Komaba",A("1093934317316519877"),"Airbnb",844,"Shibuya, 4 notti: oltre 160 euro a notte, tolto il 28 dicembre 2026"],
 ["N+HOTEL Akihabara No.2",T(102331536),"Trip.com",597,"Akihabara, 4 notti: 34 metri quadri e 1.020 recensioni, ma odore in camera in due recensioni di ottobre e dicembre 2026, futon sottili"],
 ["SilverShip Matsugaya",T(135289554),"Trip.com",657,"Ueno, 4 notti: foto da 8,5 e due camere, ma solo 2 recensioni"],
 ["Nestay Inn Tokyo Ueno",T(126720949),"Trip.com",630,"Ueno, 4 notti: odore di fogna in bagno in una recensione, check-in senza codice"],
